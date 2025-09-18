@@ -1,0 +1,5 @@
+C:\Users\Luccas\Desktop\stuff\faculdade\3 ano\1semestre\PWEB\Pratica\ficha1\Ex3\obj\Debug\net8.0\Ex3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luccas\Desktop\stuff\faculdade\3 ano\1semestre\PWEB\Pratica\ficha1\Ex3\obj\Debug\net8.0\Ex3.AssemblyInfoInputs.cache
+C:\Users\Luccas\Desktop\stuff\faculdade\3 ano\1semestre\PWEB\Pratica\ficha1\Ex3\obj\Debug\net8.0\Ex3.AssemblyInfo.cs
+C:\Users\Luccas\Desktop\stuff\faculdade\3 ano\1semestre\PWEB\Pratica\ficha1\Ex3\obj\Debug\net8.0\Ex3.csproj.CoreCompileInputs.cache
+C:\Users\Luccas\Desktop\stuff\faculdade\3 ano\1semestre\PWEB\Pratica\ficha1\Ex3\obj\Debug\net8.0\Ex3.sourcelink.json
